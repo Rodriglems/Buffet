@@ -5,7 +5,6 @@ import { toast } from "sonner";
 import {
   ArrowLeft,
   ArrowRight,
-  CalendarDays,
   Check,
   CheckCircle2,
   ClipboardCheck,
@@ -1140,9 +1139,6 @@ export function FormularioOrcamento({
                     onChange={(e) => atualizar("cidade", e.target.value)}
                   />
                 </div>
-                <p className="text-muted-foreground mt-3 flex items-center gap-2 text-xs">
-                  <CalendarDays className="size-4" /> A partir de amanhã.
-                </p>
               </div>
 
               <div className="border-border border-t pt-7">
